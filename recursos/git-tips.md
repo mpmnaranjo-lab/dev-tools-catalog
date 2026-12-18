@@ -4,10 +4,12 @@
 
 Configurar el nombre y correo del usuario:
 
+Nota: El correo configurado debe coincidir con el correo asociado a tu cuenta de GitHub para identificar correctamente tus contribuciones.
+
 ```bash
 git config --global user.name "Tu nombre"
 git config --global user.email "tu-correo@example.com"
-```
+
 
 ## 2. Consultar el estado del repositorio
 
